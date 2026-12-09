@@ -1,0 +1,113 @@
+{
+  "added_examples": 505,
+  "added_duke": 203,
+  "added_comparison": 302,
+  "combined_examples": 1391,
+  "selection": "Both new checkpoints beat the incumbent on expanded validation balanced accuracy; selection used validation data.",
+  "models": {
+    "apparel": {
+      "previous_examples": 438,
+      "added_examples": 410,
+      "total_examples": 848,
+      "splits": {
+        "train": {
+          "total": 594,
+          "duke": 321,
+          "other": 273,
+          "groups": 468
+        },
+        "validation": {
+          "total": 166,
+          "duke": 80,
+          "other": 86,
+          "groups": 120
+        },
+        "test": {
+          "total": 88,
+          "duke": 51,
+          "other": 37,
+          "groups": 67
+        }
+      },
+      "added_labels": {
+        "1": 197,
+        "0": 213
+      },
+      "sources": {
+        "duke_store": 171,
+        "47brand": 93,
+        "campuscolors": 76,
+        "trueclassic": 70
+      },
+      "fixed_test_images": 88,
+      "previous_accuracy": 0.9318181818181818,
+      "new_accuracy": 0.9545454545454546,
+      "confusion_matrix": [
+        [
+          35,
+          2
+        ],
+        [
+          2,
+          49
+        ]
+      ],
+      "checkpoint_epoch": 13,
+      "test_ids_and_hashes_unchanged": true
+    },
+    "accessories": {
+      "previous_examples": 448,
+      "added_examples": 95,
+      "total_examples": 543,
+      "splits": {
+        "train": {
+          "total": 347,
+          "duke": 139,
+          "other": 208,
+          "groups": 221
+        },
+        "validation": {
+          "total": 106,
+          "duke": 48,
+          "other": 58,
+          "groups": 63
+        },
+        "test": {
+          "total": 90,
+          "duke": 46,
+          "other": 44,
+          "groups": 53
+        }
+      },
+      "added_labels": {
+        "1": 6,
+        "0": 89
+      },
+      "sources": {
+        "47brand": 88,
+        "campuscolors": 6,
+        "duke_store": 1
+      },
+      "fixed_test_images": 90,
+      "previous_accuracy": 0.8555555555555555,
+      "new_accuracy": 0.8777777777777778,
+      "confusion_matrix": [
+        [
+          37,
+          7
+        ],
+        [
+          4,
+          42
+        ]
+      ],
+      "checkpoint_epoch": 8,
+      "test_ids_and_hashes_unchanged": true
+    }
+  },
+  "limitations": [
+    "Catalog tests were inspected during development.",
+    "Independent live-webcam accuracy remains unmeasured.",
+    "New designs may share catalog backgrounds and professional models."
+  ]
+}

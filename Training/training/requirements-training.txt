@@ -1,0 +1,7 @@
+-r ../requirements.txt
+torch>=2.5
+torchvision>=0.20
+scikit-learn>=1.5
+requests>=2.32
+onnx>=1.17
+onnxscript>=0.2
