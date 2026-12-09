@@ -1,0 +1,720 @@
+{
+  "task": "Duke branded apparel versus comparison apparel; enrollment is not a label",
+  "backbone": "torchvision MobileNetV3 large ImageNet pretrained, fine-tuned tail and classifier",
+  "counts": {
+    "train": {
+      "total": 594,
+      "duke": 321,
+      "other": 273,
+      "groups": 468
+    },
+    "validation": {
+      "total": 166,
+      "duke": 80,
+      "other": 86,
+      "groups": 120
+    },
+    "test": {
+      "total": 88,
+      "duke": 51,
+      "other": 37,
+      "groups": 67
+    }
+  },
+  "best_epoch": 13,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.35100640183446385,
+      "validation_loss": 0.18379023657179808,
+      "validation_balanced_accuracy": 0.9347383720930232
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.14481002805434695,
+      "validation_loss": 0.18283351874802697,
+      "validation_balanced_accuracy": 0.9446220930232558
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.0818604016088589,
+      "validation_loss": 0.1637635953909262,
+      "validation_balanced_accuracy": 0.9508720930232558
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.07229263771024316,
+      "validation_loss": 0.10805614493365413,
+      "validation_balanced_accuracy": 0.9454941860465116
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.053209742785250945,
+      "validation_loss": 0.22406212572804585,
+      "validation_balanced_accuracy": 0.9450581395348838
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.06258526688076807,
+      "validation_loss": 0.11370056486463123,
+      "validation_balanced_accuracy": 0.9517441860465117
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.07513756890377886,
+      "validation_loss": 0.13290277300220688,
+      "validation_balanced_accuracy": 0.9343023255813954
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.030228087918198934,
+      "validation_loss": 0.0968809393686038,
+      "validation_balanced_accuracy": 0.9633720930232558
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.007493223782313924,
+      "validation_loss": 0.1811129790601341,
+      "validation_balanced_accuracy": 0.9459302325581396
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.012512704601047316,
+      "validation_loss": 0.12740914186692182,
+      "validation_balanced_accuracy": 0.9633720930232558
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.012899838735742231,
+      "validation_loss": 0.24128375879027264,
+      "validation_balanced_accuracy": 0.9571220930232558
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.0289001665779425,
+      "validation_loss": 0.1562809726011177,
+      "validation_balanced_accuracy": 0.9521802325581395
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.02692285151046823,
+      "validation_loss": 0.12456157044273782,
+      "validation_balanced_accuracy": 0.9700581395348837
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.028809951016981614,
+      "validation_loss": 0.20501217105868955,
+      "validation_balanced_accuracy": 0.95
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.04873344292623141,
+      "validation_loss": 0.20146520194530904,
+      "validation_balanced_accuracy": 0.9409883720930232
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.013808302792533526,
+      "validation_loss": 0.1371424796966535,
+      "validation_balanced_accuracy": 0.9526162790697674
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.0031281606305983037,
+      "validation_loss": 0.14527583376024783,
+      "validation_balanced_accuracy": 0.9633720930232558
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.011895812315793187,
+      "validation_loss": 0.07005027325275127,
+      "validation_balanced_accuracy": 0.9579941860465117
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.0054784713437712905,
+      "validation_loss": 0.18829776474942747,
+      "validation_balanced_accuracy": 0.9646802325581396
+    }
+  ],
+  "view": "apparel",
+  "test_accuracy_at_0_5": 0.9545454545454546,
+  "test_balanced_accuracy_at_0_5": 0.9533651298357181,
+  "test_auc": 0.9957604663487016,
+  "test_confusion_at_0_5": [
+    [
+      35,
+      2
+    ],
+    [
+      2,
+      49
+    ]
+  ],
+  "positive_threshold": 0.9,
+  "negative_threshold": 0.1,
+  "test_decision_coverage": 0.9090909090909091,
+  "test_decided_accuracy": 1.0,
+  "test_positive_precision": 1.0,
+  "test_positive_recall": 0.9607843137254902,
+  "limitations": [
+    "Catalog photos, not a webcam benchmark",
+    "Limited apparel sources and comparison brands",
+    "No labeled examples from the user's room",
+    "Scores are not calibrated probabilities of affiliation",
+    "Pose, OCR, and temporal fusion were not measured by this classifier-only test"
+  ],
+  "test_predictions": [
+    {
+      "product_id": "duke-2411229",
+      "label": 1,
+      "score": 0.9999995231628418
+    },
+    {
+      "product_id": "duke-2402796",
+      "label": 1,
+      "score": 0.9999884963035583
+    },
+    {
+      "product_id": "duke-2402788",
+      "label": 1,
+      "score": 0.9998897910118103
+    },
+    {
+      "product_id": "duke-2407375",
+      "label": 1,
+      "score": 0.9965880811214447
+    },
+    {
+      "product_id": "duke-2408467",
+      "label": 1,
+      "score": 0.9991593062877655
+    },
+    {
+      "product_id": "duke-2408446",
+      "label": 1,
+      "score": 0.9981367290019989
+    },
+    {
+      "product_id": "duke-2406712",
+      "label": 1,
+      "score": 0.99265256524086
+    },
+    {
+      "product_id": "duke-2405973",
+      "label": 1,
+      "score": 0.9998108744621277
+    },
+    {
+      "product_id": "duke-2405666",
+      "label": 1,
+      "score": 0.9022339284420013
+    },
+    {
+      "product_id": "duke-2405998",
+      "label": 1,
+      "score": 0.9994358122348785
+    },
+    {
+      "product_id": "duke-2376036",
+      "label": 1,
+      "score": 0.9999931454658508
+    },
+    {
+      "product_id": "duke-2376015",
+      "label": 1,
+      "score": 0.9999985098838806
+    },
+    {
+      "product_id": "duke-2397487",
+      "label": 1,
+      "score": 0.9999709129333496
+    },
+    {
+      "product_id": "duke-2396064",
+      "label": 1,
+      "score": 0.9999720454216003
+    },
+    {
+      "product_id": "duke-24501",
+      "label": 1,
+      "score": 0.9999998211860657
+    },
+    {
+      "product_id": "duke-2403274",
+      "label": 1,
+      "score": 1.0
+    },
+    {
+      "product_id": "duke-2398707",
+      "label": 1,
+      "score": 0.9995990991592407
+    },
+    {
+      "product_id": "duke-2401418",
+      "label": 1,
+      "score": 0.9998528063297272
+    },
+    {
+      "product_id": "duke-2394709",
+      "label": 1,
+      "score": 0.9999281167984009
+    },
+    {
+      "product_id": "duke-2397616",
+      "label": 1,
+      "score": 0.9999995231628418
+    },
+    {
+      "product_id": "duke-2397609",
+      "label": 1,
+      "score": 0.9999886751174927
+    },
+    {
+      "product_id": "duke-2397602",
+      "label": 1,
+      "score": 0.9999997615814209
+    },
+    {
+      "product_id": "duke-2397595",
+      "label": 1,
+      "score": 0.9999973177909851
+    },
+    {
+      "product_id": "duke-2397588",
+      "label": 1,
+      "score": 0.9999966025352478
+    },
+    {
+      "product_id": "duke-2397581",
+      "label": 1,
+      "score": 0.9999707937240601
+    },
+    {
+      "product_id": "duke-31088",
+      "label": 1,
+      "score": 0.9999554753303528
+    },
+    {
+      "product_id": "duke-2389633",
+      "label": 1,
+      "score": 0.46082278341054916
+    },
+    {
+      "product_id": "duke-2363042",
+      "label": 1,
+      "score": 0.9956761598587036
+    },
+    {
+      "product_id": "duke-2363032",
+      "label": 1,
+      "score": 0.9755323529243469
+    },
+    {
+      "product_id": "duke-31311",
+      "label": 1,
+      "score": 0.9893442094326019
+    },
+    {
+      "product_id": "duke-31304",
+      "label": 1,
+      "score": 0.9934062659740448
+    },
+    {
+      "product_id": "duke-21356",
+      "label": 1,
+      "score": 0.9961617887020111
+    },
+    {
+      "product_id": "duke-21350",
+      "label": 1,
+      "score": 0.9991360306739807
+    },
+    {
+      "product_id": "duke-12828",
+      "label": 1,
+      "score": 0.999965250492096
+    },
+    {
+      "product_id": "duke-560782",
+      "label": 1,
+      "score": 0.9595057666301727
+    },
+    {
+      "product_id": "duke-566393",
+      "label": 1,
+      "score": 0.9975544810295105
+    },
+    {
+      "product_id": "duke-31287",
+      "label": 1,
+      "score": 0.9999845623970032
+    },
+    {
+      "product_id": "duke-26771",
+      "label": 1,
+      "score": 1.0
+    },
+    {
+      "product_id": "duke-31135",
+      "label": 1,
+      "score": 0.9999999403953552
+    },
+    {
+      "product_id": "duke-24921",
+      "label": 1,
+      "score": 0.9350831210613251
+    },
+    {
+      "product_id": "duke-2375994",
+      "label": 1,
+      "score": 0.9999926686286926
+    },
+    {
+      "product_id": "duke-2376001",
+      "label": 1,
+      "score": 0.9999931454658508
+    },
+    {
+      "product_id": "duke-2376043",
+      "label": 1,
+      "score": 0.9999997615814209
+    },
+    {
+      "product_id": "duke-10743",
+      "label": 1,
+      "score": 0.9999991059303284
+    },
+    {
+      "product_id": "duke-19854",
+      "label": 1,
+      "score": 0.9975654184818268
+    },
+    {
+      "product_id": "duke-2404180",
+      "label": 1,
+      "score": 0.9535007178783417
+    },
+    {
+      "product_id": "47-7034989838408",
+      "label": 1,
+      "score": 0.10538080893456936
+    },
+    {
+      "product_id": "47-7142663094344",
+      "label": 1,
+      "score": 0.9967375099658966
+    },
+    {
+      "product_id": "47-7072534495304",
+      "label": 1,
+      "score": 0.9951595962047577
+    },
+    {
+      "product_id": "47-6981552406600",
+      "label": 1,
+      "score": 0.9391199946403503
+    },
+    {
+      "product_id": "47-6997259386952",
+      "label": 1,
+      "score": 0.9983508288860321
+    },
+    {
+      "product_id": "47-6690240528456",
+      "label": 0,
+      "score": 0.0030384619858523365
+    },
+    {
+      "product_id": "47-7034964672584",
+      "label": 0,
+      "score": 0.7417643368244171
+    },
+    {
+      "product_id": "47-7034995277896",
+      "label": 0,
+      "score": 0.5037579536437988
+    },
+    {
+      "product_id": "47-6729457041480",
+      "label": 0,
+      "score": 0.051310855778865516
+    },
+    {
+      "product_id": "47-7032295194696",
+      "label": 0,
+      "score": 0.05621561664156616
+    },
+    {
+      "product_id": "47-6765221281864",
+      "label": 0,
+      "score": 0.10086363926529884
+    },
+    {
+      "product_id": "47-7023777448008",
+      "label": 0,
+      "score": 0.05623513553291559
+    },
+    {
+      "product_id": "47-7072535248968",
+      "label": 0,
+      "score": 0.49057967960834503
+    },
+    {
+      "product_id": "47-7125058912328",
+      "label": 0,
+      "score": 6.995122721065172e-05
+    },
+    {
+      "product_id": "47-7035226062920",
+      "label": 0,
+      "score": 0.0020816402625314367
+    },
+    {
+      "product_id": "47-6988402425928",
+      "label": 0,
+      "score": 0.004312274832045659
+    },
+    {
+      "product_id": "47-6978873000008",
+      "label": 0,
+      "score": 1.0824149562771446e-10
+    },
+    {
+      "product_id": "47-7111589298248",
+      "label": 0,
+      "score": 0.00025657455262262374
+    },
+    {
+      "product_id": "47-7035018248264",
+      "label": 0,
+      "score": 0.09118688106536865
+    },
+    {
+      "product_id": "47-6559720636488",
+      "label": 0,
+      "score": 1.809254779328029e-07
+    },
+    {
+      "product_id": "47-6986606444616",
+      "label": 0,
+      "score": 2.7977514946542215e-05
+    },
+    {
+      "product_id": "47-4598791012424",
+      "label": 0,
+      "score": 5.1039135541941505e-05
+    },
+    {
+      "product_id": "47-6831216656456",
+      "label": 0,
+      "score": 4.0798992586132954e-05
+    },
+    {
+      "product_id": "47-6992812146760",
+      "label": 0,
+      "score": 8.094597615126986e-05
+    },
+    {
+      "product_id": "47-7127320952904",
+      "label": 0,
+      "score": 0.21929384768009186
+    },
+    {
+      "product_id": "47-7117538787400",
+      "label": 0,
+      "score": 0.2481643185019493
+    },
+    {
+      "product_id": "47-15785449455688",
+      "label": 0,
+      "score": 6.445156441259314e-05
+    },
+    {
+      "product_id": "47-15789748158536",
+      "label": 0,
+      "score": 3.460420521150809e-05
+    },
+    {
+      "product_id": "47-6763906596936",
+      "label": 0,
+      "score": 1.464130894746063e-06
+    },
+    {
+      "product_id": "47-7035017887816",
+      "label": 0,
+      "score": 2.438868432363961e-05
+    },
+    {
+      "product_id": "tc-9365094007061",
+      "label": 0,
+      "score": 1.851702972999192e-05
+    },
+    {
+      "product_id": "tc-9364709638421",
+      "label": 0,
+      "score": 2.2922688458493212e-06
+    },
+    {
+      "product_id": "tc-9364919615765",
+      "label": 0,
+      "score": 9.09527693693235e-06
+    },
+    {
+      "product_id": "tc-9364789133589",
+      "label": 0,
+      "score": 8.781533097135252e-06
+    },
+    {
+      "product_id": "tc-9575326777621",
+      "label": 0,
+      "score": 5.397737257162305e-09
+    },
+    {
+      "product_id": "tc-9364731560213",
+      "label": 0,
+      "score": 2.2922688458493212e-06
+    },
+    {
+      "product_id": "tc-9337341346069",
+      "label": 0,
+      "score": 6.896772624997993e-06
+    },
+    {
+      "product_id": "tc-9364775993621",
+      "label": 0,
+      "score": 0.00020609877174138092
+    },
+    {
+      "product_id": "tc-9365147320597",
+      "label": 0,
+      "score": 8.886631519544608e-07
+    },
+    {
+      "product_id": "tc-9418993959189",
+      "label": 0,
+      "score": 1.0068266607099474e-06
+    },
+    {
+      "product_id": "tc-9337297895701",
+      "label": 0,
+      "score": 3.830127980108955e-06
+    },
+    {
+      "product_id": "tc-9364674642197",
+      "label": 0,
+      "score": 4.54738055850612e-05
+    }
+  ],
+  "preprocessing": "RGB, ImageNet mean/std, Pillow bilinear 224x224 resize",
+  "test_protocol": "Original held-out product IDs and image SHA-256 values retained; average of two deterministic catalog views.",
+  "expansion_summary": {
+    "previous": 438,
+    "added": 410,
+    "downloaded_new": 454,
+    "excluded_new": 44,
+    "protected_test_ids": [
+      "duke-2411229",
+      "duke-2402796",
+      "duke-2402788",
+      "duke-2407375",
+      "duke-2408467",
+      "duke-2408446",
+      "duke-2406712",
+      "duke-2405973",
+      "duke-2405666",
+      "duke-2405998",
+      "duke-2376036",
+      "duke-2376015",
+      "duke-2397487",
+      "duke-2396064",
+      "duke-24501",
+      "duke-2403274",
+      "duke-2398707",
+      "duke-2401418",
+      "duke-2394709",
+      "duke-2397616",
+      "duke-2397609",
+      "duke-2397602",
+      "duke-2397595",
+      "duke-2397588",
+      "duke-2397581",
+      "duke-31088",
+      "duke-2389633",
+      "duke-2363042",
+      "duke-2363032",
+      "duke-31311",
+      "duke-31304",
+      "duke-21356",
+      "duke-21350",
+      "duke-12828",
+      "duke-560782",
+      "duke-566393",
+      "duke-31287",
+      "duke-26771",
+      "duke-31135",
+      "duke-24921",
+      "duke-2375994",
+      "duke-2376001",
+      "duke-2376043",
+      "duke-10743",
+      "duke-19854",
+      "duke-2404180",
+      "47-7034989838408",
+      "47-7142663094344",
+      "47-7072534495304",
+      "47-6981552406600",
+      "47-6997259386952",
+      "47-6690240528456",
+      "47-7034964672584",
+      "47-7034995277896",
+      "47-6729457041480",
+      "47-7032295194696",
+      "47-6765221281864",
+      "47-7023777448008",
+      "47-7072535248968",
+      "47-7125058912328",
+      "47-7035226062920",
+      "47-6988402425928",
+      "47-6978873000008",
+      "47-7111589298248",
+      "47-7035018248264",
+      "47-6559720636488",
+      "47-6986606444616",
+      "47-4598791012424",
+      "47-6831216656456",
+      "47-6992812146760",
+      "47-7127320952904",
+      "47-7117538787400",
+      "47-15785449455688",
+      "47-15789748158536",
+      "47-6763906596936",
+      "47-7035017887816",
+      "tc-9365094007061",
+      "tc-9364709638421",
+      "tc-9364919615765",
+      "tc-9364789133589",
+      "tc-9575326777621",
+      "tc-9364731560213",
+      "tc-9337341346069",
+      "tc-9364775993621",
+      "tc-9365147320597",
+      "tc-9418993959189",
+      "tc-9337297895701",
+      "tc-9364674642197"
+    ],
+    "split_counts": {
+      "train": 594,
+      "validation": 166,
+      "test": 88
+    },
+    "protection": "New groups matching any published validation/test product were excluded; old assignments were retained."
+  },
+  "previous_fixed_test_accuracy": 0.9318181818181818,
+  "selection_validation_baseline": {
+    "validation_images": 166,
+    "balanced_accuracy": 0.9343023255813954,
+    "loss": 0.2832177680995708
+  }
+}

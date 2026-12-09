@@ -1,0 +1,48 @@
+This package includes a trained apparel classifier and a third-party pose model.
+
+PERSON / POSE MODEL
+Ultralytics YOLO11s-pose, exported to ONNX with fixed 640x640 input and opset 12.
+Source weights
+https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11s-pose.pt
+Model documentation
+https://docs.ultralytics.com/models/yolo11/
+Upstream license
+https://github.com/ultralytics/ultralytics/blob/main/LICENSE
+Ultralytics offers AGPL-3.0 and enterprise licensing options. The included pose
+weights are the public AGPL model. The supplied application source is provided
+under AGPL-3.0. See LICENSE.txt. The pretrained pose model was not trained anew.
+
+DUKE APPAREL CLASSIFIER
+MobileNetV3 Large, initialized using torchvision IMAGENET1K_V2 weights and then
+fine-tuned on collected catalog apparel photos. Early feature blocks were frozen.
+https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.mobilenet_v3_large.html
+Torchvision source license
+https://github.com/pytorch/vision/blob/main/LICENSE
+Training provenance, source URLs, split groups, hashes, and metrics are included.
+
+SOURCE IMAGES
+Public product photos from Duke University Stores, '47, and True Classic were
+used as labeled apparel examples. Source owners retain their image rights.
+The original product photos are not included in this downloadable package.
+The dataset manifest lists exact image and product URLs for reproducibility.
+The supplied collector can retrieve those images again when still available.
+
+LABEL INTERPRETATION
+The trained labels concern Duke-branded apparel. Enrollment, fan identity,
+membership, and a person's own affiliation were not labeled or verified.
+Model scores are classifier outputs, not probabilities of university enrollment.
+
+ACCESSORY MODELS
+The accessory classifier is a separate MobileNetV3 Large fine-tuned on hats,
+bags, and no-hat head crops. It uses ImageNet V2 initialization.
+The object detector is Ultralytics YOLO11s, exported to fixed 640x640 ONNX.
+https://github.com/ultralytics/assets/releases/download/v8.3.0/yolo11s.pt
+Its public weights use the same upstream AGPL-3.0 licensing as the pose model.
+Additional comparison bag photos came from Topo Designs. Original photos and
+testing photos are not distributed in this package.
+
+SAMPLE EXPANSION
+Additional apparel and comparison photos came from Campus Colors and the existing
+catalog sources. New models were retrained on expanded data. The fixed test
+products were retained. See models/sample_expansion.json for the counts and
+comparison results. Original photos remain with their respective source owners.

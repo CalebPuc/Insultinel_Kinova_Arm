@@ -1,0 +1,721 @@
+{
+  "task": "Duke accessories versus comparison accessories or no hat",
+  "backbone": "torchvision MobileNetV3 large ImageNet pretrained, fine-tuned tail and classifier",
+  "counts": {
+    "train": {
+      "total": 347,
+      "duke": 139,
+      "other": 208,
+      "groups": 221
+    },
+    "validation": {
+      "total": 106,
+      "duke": 48,
+      "other": 58,
+      "groups": 63
+    },
+    "test": {
+      "total": 90,
+      "duke": 46,
+      "other": 44,
+      "groups": 53
+    }
+  },
+  "best_epoch": 8,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.37356560739557065,
+      "validation_loss": 0.3371645397757383,
+      "validation_balanced_accuracy": 0.8649425287356323
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.097050943913781,
+      "validation_loss": 0.30801679849531793,
+      "validation_balanced_accuracy": 0.8997844827586207
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.09885851825488146,
+      "validation_loss": 0.23349725288946696,
+      "validation_balanced_accuracy": 0.8958333333333333
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.046433078704847384,
+      "validation_loss": 0.20057188458049652,
+      "validation_balanced_accuracy": 0.9238505747126436
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.034935311167380134,
+      "validation_loss": 0.40259346210698616,
+      "validation_balanced_accuracy": 0.8491379310344828
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.031759325395269794,
+      "validation_loss": 0.2595637996397305,
+      "validation_balanced_accuracy": 0.9098419540229885
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.03570465281948257,
+      "validation_loss": 0.31980582421043735,
+      "validation_balanced_accuracy": 0.8699712643678161
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.01521702281284778,
+      "validation_loss": 0.12896687952187055,
+      "validation_balanced_accuracy": 0.9601293103448276
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.011094689442170918,
+      "validation_loss": 0.3450396991489709,
+      "validation_balanced_accuracy": 0.90625
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.048992330571044414,
+      "validation_loss": 0.30040145073634783,
+      "validation_balanced_accuracy": 0.9012212643678161
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.010741116615919455,
+      "validation_loss": 0.4129415358112877,
+      "validation_balanced_accuracy": 0.9048132183908046
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.07227917282502583,
+      "validation_loss": 0.18642166132372875,
+      "validation_balanced_accuracy": 0.8979885057471264
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.009958680057224247,
+      "validation_loss": 0.22557291126662607,
+      "validation_balanced_accuracy": 0.8979885057471264
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.01206765497496818,
+      "validation_loss": 0.18719343612178574,
+      "validation_balanced_accuracy": 0.9410919540229885
+    }
+  ],
+  "view": "full",
+  "test_accuracy_at_0_5": 0.8777777777777778,
+  "test_balanced_accuracy_at_0_5": 0.8769762845849802,
+  "test_auc": 0.9678853754940712,
+  "test_confusion_at_0_5": [
+    [
+      37,
+      7
+    ],
+    [
+      4,
+      42
+    ]
+  ],
+  "positive_threshold": 0.9,
+  "negative_threshold": 0.1,
+  "test_decision_coverage": 0.8777777777777778,
+  "test_decided_accuracy": 0.9367088607594937,
+  "test_positive_precision": 0.926829268292683,
+  "test_positive_recall": 0.8260869565217391,
+  "limitations": [
+    "Catalog photos, not a webcam benchmark",
+    "Limited apparel sources and comparison brands",
+    "No labeled examples from the user's room",
+    "Scores are not calibrated probabilities of affiliation",
+    "Pose, OCR, and temporal fusion were not measured by this classifier-only test"
+  ],
+  "test_predictions": [
+    {
+      "product_id": "accessory-duke-2405098",
+      "label": 1,
+      "score": 0.21215584129095078
+    },
+    {
+      "product_id": "accessory-duke-2405099",
+      "label": 1,
+      "score": 0.8334681391716003
+    },
+    {
+      "product_id": "accessory-duke-2405103",
+      "label": 1,
+      "score": 0.9999911189079285
+    },
+    {
+      "product_id": "accessory-duke-2405111",
+      "label": 1,
+      "score": 0.9999992847442627
+    },
+    {
+      "product_id": "accessory-duke-2361457",
+      "label": 1,
+      "score": 1.0
+    },
+    {
+      "product_id": "accessory-duke-2410523",
+      "label": 1,
+      "score": 1.0
+    },
+    {
+      "product_id": "accessory-duke-2410522",
+      "label": 1,
+      "score": 0.9999984502792358
+    },
+    {
+      "product_id": "accessory-duke-2410480",
+      "label": 1,
+      "score": 1.0
+    },
+    {
+      "product_id": "accessory-duke-2414039",
+      "label": 1,
+      "score": 0.9757725894451141
+    },
+    {
+      "product_id": "accessory-duke-2412092",
+      "label": 1,
+      "score": 1.0
+    },
+    {
+      "product_id": "accessory-duke-2407885",
+      "label": 1,
+      "score": 0.9999878406524658
+    },
+    {
+      "product_id": "accessory-duke-2407882",
+      "label": 1,
+      "score": 1.0
+    },
+    {
+      "product_id": "accessory-duke-2407879",
+      "label": 1,
+      "score": 1.0
+    },
+    {
+      "product_id": "accessory-duke-2408601",
+      "label": 1,
+      "score": 0.9999744892120361
+    },
+    {
+      "product_id": "accessory-duke-2379454",
+      "label": 1,
+      "score": 0.8966963887214661
+    },
+    {
+      "product_id": "accessory-duke-2403002",
+      "label": 1,
+      "score": 1.0
+    },
+    {
+      "product_id": "accessory-duke-2392731",
+      "label": 1,
+      "score": 1.0
+    },
+    {
+      "product_id": "accessory-duke-2392730",
+      "label": 1,
+      "score": 1.0
+    },
+    {
+      "product_id": "accessory-duke-2383694",
+      "label": 1,
+      "score": 1.0
+    },
+    {
+      "product_id": "accessory-duke-2361559",
+      "label": 1,
+      "score": 0.22365035861730576
+    },
+    {
+      "product_id": "accessory-duke-2361431",
+      "label": 1,
+      "score": 1.0
+    },
+    {
+      "product_id": "accessory-duke-32861",
+      "label": 1,
+      "score": 1.0
+    },
+    {
+      "product_id": "accessory-duke-17951",
+      "label": 1,
+      "score": 0.99989253282547
+    },
+    {
+      "product_id": "accessory-duke-14239",
+      "label": 1,
+      "score": 0.9997941851615906
+    },
+    {
+      "product_id": "accessory-duke-2363053",
+      "label": 1,
+      "score": 0.9999998807907104
+    },
+    {
+      "product_id": "accessory-duke-2405995",
+      "label": 1,
+      "score": 0.9999999403953552
+    },
+    {
+      "product_id": "accessory-duke-2407878",
+      "label": 1,
+      "score": 0.9967743456363678
+    },
+    {
+      "product_id": "accessory-duke-2394608",
+      "label": 1,
+      "score": 0.9501983225345612
+    },
+    {
+      "product_id": "accessory-duke-2397533",
+      "label": 1,
+      "score": 0.9999991655349731
+    },
+    {
+      "product_id": "accessory-duke-2383689",
+      "label": 1,
+      "score": 0.9999986886978149
+    },
+    {
+      "product_id": "accessory-duke-49303",
+      "label": 1,
+      "score": 0.999966025352478
+    },
+    {
+      "product_id": "accessory-duke-2408490",
+      "label": 1,
+      "score": 0.9738544225692749
+    },
+    {
+      "product_id": "accessory-47-7149331152968-v0",
+      "label": 1,
+      "score": 0.9480207562446594
+    },
+    {
+      "product_id": "accessory-47-7035038662728-v0",
+      "label": 1,
+      "score": 0.9960362017154694
+    },
+    {
+      "product_id": "accessory-47-7035038662728-v1",
+      "label": 1,
+      "score": 0.9896418750286102
+    },
+    {
+      "product_id": "accessory-47-7035033026632-v0",
+      "label": 1,
+      "score": 0.9999998807907104
+    },
+    {
+      "product_id": "accessory-47-7035033026632-v1",
+      "label": 1,
+      "score": 0.9999998807907104
+    },
+    {
+      "product_id": "accessory-47-7036214607944-v0",
+      "label": 1,
+      "score": 0.03708948194980621
+    },
+    {
+      "product_id": "accessory-47-7036214607944-v1",
+      "label": 1,
+      "score": 0.022484061308205128
+    },
+    {
+      "product_id": "accessory-47-7030412116040-v0",
+      "label": 0,
+      "score": 0.9329349398612976
+    },
+    {
+      "product_id": "accessory-47-7035029618760-v0",
+      "label": 0,
+      "score": 0.783691793680191
+    },
+    {
+      "product_id": "accessory-47-7035029618760-v1",
+      "label": 0,
+      "score": 0.8268828690052032
+    },
+    {
+      "product_id": "accessory-47-7035029061704-v0",
+      "label": 0,
+      "score": 0.9890521168708801
+    },
+    {
+      "product_id": "accessory-47-7035029061704-v1",
+      "label": 0,
+      "score": 0.9992201924324036
+    },
+    {
+      "product_id": "accessory-47-7035037909064-v0",
+      "label": 0,
+      "score": 0.3829742968082428
+    },
+    {
+      "product_id": "accessory-47-7035037909064-v1",
+      "label": 0,
+      "score": 0.7276475429534912
+    },
+    {
+      "product_id": "accessory-47-7035034402888-v0",
+      "label": 0,
+      "score": 1.6922953818720998e-05
+    },
+    {
+      "product_id": "accessory-47-7035034402888-v1",
+      "label": 0,
+      "score": 0.884554386138916
+    },
+    {
+      "product_id": "accessory-47-7036215623752-v0",
+      "label": 0,
+      "score": 6.511095989480964e-06
+    },
+    {
+      "product_id": "accessory-47-7036215623752-v1",
+      "label": 0,
+      "score": 1.1012767799911671e-06
+    },
+    {
+      "product_id": "accessory-47-7035029815368-v0",
+      "label": 0,
+      "score": 0.002965223597129807
+    },
+    {
+      "product_id": "accessory-47-7035029815368-v1",
+      "label": 0,
+      "score": 0.03413814818486571
+    },
+    {
+      "product_id": "accessory-47-7035039154248-v0",
+      "label": 0,
+      "score": 0.09792758896946907
+    },
+    {
+      "product_id": "accessory-47-7035039154248-v1",
+      "label": 0,
+      "score": 0.003284394391812384
+    },
+    {
+      "product_id": "accessory-47-7028221247560-v0",
+      "label": 0,
+      "score": 4.350315769841018e-07
+    },
+    {
+      "product_id": "accessory-47-7028221247560-v1",
+      "label": 0,
+      "score": 0.002953886054456234
+    },
+    {
+      "product_id": "accessory-47-7035030569032-v0",
+      "label": 0,
+      "score": 8.783709972703946e-06
+    },
+    {
+      "product_id": "accessory-47-7035030569032-v1",
+      "label": 0,
+      "score": 7.144956816773629e-05
+    },
+    {
+      "product_id": "accessory-topo-8217514573877",
+      "label": 0,
+      "score": 0.00016943666014412884
+    },
+    {
+      "product_id": "accessory-topo-8193166180405",
+      "label": 0,
+      "score": 4.827402926821378e-05
+    },
+    {
+      "product_id": "accessory-topo-8217069420597",
+      "label": 0,
+      "score": 4.852396159549244e-05
+    },
+    {
+      "product_id": "accessory-topo-8217068896309",
+      "label": 0,
+      "score": 0.0004826267249882221
+    },
+    {
+      "product_id": "accessory-topo-8217069092917",
+      "label": 0,
+      "score": 1.1117077974631684e-05
+    },
+    {
+      "product_id": "accessory-topo-8217514541109",
+      "label": 0,
+      "score": 0.0006968687084736302
+    },
+    {
+      "product_id": "accessory-topo-8217069518901",
+      "label": 0,
+      "score": 1.4065097087012646e-08
+    },
+    {
+      "product_id": "accessory-topo-8217514246197",
+      "label": 0,
+      "score": 1.0837761408311053e-06
+    },
+    {
+      "product_id": "accessory-topo-8217069453365",
+      "label": 0,
+      "score": 4.290850910138033e-07
+    },
+    {
+      "product_id": "accessory-topo-8217069125685",
+      "label": 0,
+      "score": 0.0003982698981417343
+    },
+    {
+      "product_id": "accessory-topo-8217068863541",
+      "label": 0,
+      "score": 9.547529589326587e-05
+    },
+    {
+      "product_id": "accessory-topo-8217514278965",
+      "label": 0,
+      "score": 4.1397346649318933e-05
+    },
+    {
+      "product_id": "accessory-topo-8217514344501",
+      "label": 0,
+      "score": 1.6201243511204666e-06
+    },
+    {
+      "product_id": "accessory-topo-8217068929077",
+      "label": 0,
+      "score": 2.427766276014154e-05
+    },
+    {
+      "product_id": "angle-duke-2405099",
+      "label": 1,
+      "score": 0.9974815249443054
+    },
+    {
+      "product_id": "angle-duke-2405103",
+      "label": 1,
+      "score": 0.9999614953994751
+    },
+    {
+      "product_id": "angle-duke-2410523",
+      "label": 1,
+      "score": 1.0
+    },
+    {
+      "product_id": "angle-duke-2410522",
+      "label": 1,
+      "score": 0.9992839992046356
+    },
+    {
+      "product_id": "angle-duke-2410480",
+      "label": 1,
+      "score": 0.994082897901535
+    },
+    {
+      "product_id": "angle-duke-2379454",
+      "label": 1,
+      "score": 0.8891020119190216
+    },
+    {
+      "product_id": "angle-duke-2361431",
+      "label": 1,
+      "score": 0.6826568841934204
+    },
+    {
+      "product_id": "head-negative-tc-9364762657045",
+      "label": 0,
+      "score": 4.006627420949371e-06
+    },
+    {
+      "product_id": "head-negative-tc-9437877633301",
+      "label": 0,
+      "score": 9.747252960323749e-08
+    },
+    {
+      "product_id": "head-negative-tc-9364919615765",
+      "label": 0,
+      "score": 1.6346182405868603e-05
+    },
+    {
+      "product_id": "head-negative-tc-9364789133589",
+      "label": 0,
+      "score": 1.6229433867920307e-06
+    },
+    {
+      "product_id": "head-negative-tc-9364753744149",
+      "label": 0,
+      "score": 2.9419047109513485e-06
+    },
+    {
+      "product_id": "head-negative-tc-9364835139861",
+      "label": 0,
+      "score": 6.835651220171712e-06
+    },
+    {
+      "product_id": "head-negative-tc-9418993959189",
+      "label": 0,
+      "score": 2.833813709912647e-06
+    },
+    {
+      "product_id": "head-negative-tc-9364718059797",
+      "label": 0,
+      "score": 5.945143129792996e-06
+    },
+    {
+      "product_id": "head-negative-tc-9364727464213",
+      "label": 0,
+      "score": 4.566046072795871e-06
+    },
+    {
+      "product_id": "head-negative-tc-9337303499029",
+      "label": 0,
+      "score": 3.415227922687336e-08
+    },
+    {
+      "product_id": "head-negative-tc-9337290588437",
+      "label": 0,
+      "score": 3.3871176583488705e-06
+    }
+  ],
+  "preprocessing": "RGB, ImageNet mean/std, Pillow bilinear 224x224 aspect-preserving gray pad",
+  "test_protocol": "Original held-out product IDs and image SHA-256 values retained; average of two deterministic catalog views.",
+  "expansion_summary": {
+    "previous": 448,
+    "added": 95,
+    "downloaded_new": 103,
+    "excluded_new": 8,
+    "protected_test_ids": [
+      "accessory-duke-2405098",
+      "accessory-duke-2405099",
+      "accessory-duke-2405103",
+      "accessory-duke-2405111",
+      "accessory-duke-2361457",
+      "accessory-duke-2410523",
+      "accessory-duke-2410522",
+      "accessory-duke-2410480",
+      "accessory-duke-2414039",
+      "accessory-duke-2412092",
+      "accessory-duke-2407885",
+      "accessory-duke-2407882",
+      "accessory-duke-2407879",
+      "accessory-duke-2408601",
+      "accessory-duke-2379454",
+      "accessory-duke-2403002",
+      "accessory-duke-2392731",
+      "accessory-duke-2392730",
+      "accessory-duke-2383694",
+      "accessory-duke-2361559",
+      "accessory-duke-2361431",
+      "accessory-duke-32861",
+      "accessory-duke-17951",
+      "accessory-duke-14239",
+      "accessory-duke-2363053",
+      "accessory-duke-2405995",
+      "accessory-duke-2407878",
+      "accessory-duke-2394608",
+      "accessory-duke-2397533",
+      "accessory-duke-2383689",
+      "accessory-duke-49303",
+      "accessory-duke-2408490",
+      "accessory-47-7149331152968-v0",
+      "accessory-47-7035038662728-v0",
+      "accessory-47-7035038662728-v1",
+      "accessory-47-7035033026632-v0",
+      "accessory-47-7035033026632-v1",
+      "accessory-47-7036214607944-v0",
+      "accessory-47-7036214607944-v1",
+      "accessory-47-7030412116040-v0",
+      "accessory-47-7035029618760-v0",
+      "accessory-47-7035029618760-v1",
+      "accessory-47-7035029061704-v0",
+      "accessory-47-7035029061704-v1",
+      "accessory-47-7035037909064-v0",
+      "accessory-47-7035037909064-v1",
+      "accessory-47-7035034402888-v0",
+      "accessory-47-7035034402888-v1",
+      "accessory-47-7036215623752-v0",
+      "accessory-47-7036215623752-v1",
+      "accessory-47-7035029815368-v0",
+      "accessory-47-7035029815368-v1",
+      "accessory-47-7035039154248-v0",
+      "accessory-47-7035039154248-v1",
+      "accessory-47-7028221247560-v0",
+      "accessory-47-7028221247560-v1",
+      "accessory-47-7035030569032-v0",
+      "accessory-47-7035030569032-v1",
+      "accessory-topo-8217514573877",
+      "accessory-topo-8193166180405",
+      "accessory-topo-8217069420597",
+      "accessory-topo-8217068896309",
+      "accessory-topo-8217069092917",
+      "accessory-topo-8217514541109",
+      "accessory-topo-8217069518901",
+      "accessory-topo-8217514246197",
+      "accessory-topo-8217069453365",
+      "accessory-topo-8217069125685",
+      "accessory-topo-8217068863541",
+      "accessory-topo-8217514278965",
+      "accessory-topo-8217514344501",
+      "accessory-topo-8217068929077",
+      "angle-duke-2405099",
+      "angle-duke-2405103",
+      "angle-duke-2410523",
+      "angle-duke-2410522",
+      "angle-duke-2410480",
+      "angle-duke-2379454",
+      "angle-duke-2361431",
+      "head-negative-tc-9364762657045",
+      "head-negative-tc-9437877633301",
+      "head-negative-tc-9364919615765",
+      "head-negative-tc-9364789133589",
+      "head-negative-tc-9364753744149",
+      "head-negative-tc-9364835139861",
+      "head-negative-tc-9418993959189",
+      "head-negative-tc-9364718059797",
+      "head-negative-tc-9364727464213",
+      "head-negative-tc-9337303499029",
+      "head-negative-tc-9337290588437"
+    ],
+    "split_counts": {
+      "test": 90,
+      "validation": 106,
+      "train": 347
+    },
+    "protection": "New groups matching any published validation/test product were excluded; old assignments were retained."
+  },
+  "previous_fixed_test_accuracy": 0.8555555555555555,
+  "selection_validation_baseline": {
+    "validation_images": 106,
+    "balanced_accuracy": 0.9464798850574713,
+    "loss": 0.15345537682953037
+  },
+  "runtime_positive_threshold": 0.97,
+  "test_by_kind": {
+    "hat": {
+      "images": 59,
+      "correct_at_0_5": 48
+    },
+    "bag": {
+      "images": 20,
+      "correct_at_0_5": 20
+    },
+    "no_hat": {
+      "images": 11,
+      "correct_at_0_5": 11
+    }
+  },
+  "test_at_runtime_positive_threshold": {
+    "positive_predictions": 38,
+    "correct_positive_predictions": 36
+  }
+}

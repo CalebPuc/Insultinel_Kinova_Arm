@@ -1,0 +1,30 @@
+[
+  {
+    "name": "duke_classifier.onnx",
+    "precision": "FP16 internal / FP32 inputs and outputs",
+    "bytes": 8442996,
+    "sha256": "d364c0e4c9980630cfd74013dcaa3ecf774623658c909baa4ac1f8f61a900955",
+    "original_fp32_sha256": "ebf2f7dbecea1cfd841b43670b551a5a640e5d7aadd627a87569020cbfb497fd"
+  },
+  {
+    "name": "person_pose.onnx",
+    "precision": "FP16 internal / FP32 inputs and outputs",
+    "bytes": 20043646,
+    "sha256": "104dc712e16d8d7a705ec706636ef266827e7d3400c62ab4ae165b88a4d78b20",
+    "original_fp32_sha256": "cdf25a6f762ea1fdd0159cb81f0e8a9e03fecfde94371536226765301dfe0f9f"
+  },
+  {
+    "name": "accessory_objects.onnx",
+    "precision": "FP16 internal / FP32 inputs and outputs",
+    "bytes": 19064661,
+    "sha256": "d87655bb3a5562689fc130b9d1c347d13d079dfa330283f9617ba14c607d38d0",
+    "original_fp32_sha256": "c586503954d6ef1cd096a7ec460ff6f5e092305507d63bba891137003d29be56"
+  },
+  {
+    "name": "accessory_classifier.onnx",
+    "precision": "FP16 internal / FP32 inputs and outputs",
+    "bytes": 8442996,
+    "sha256": "bf674875c228bd48b3dd48300b0c0a34273ba6893adf047615dc5f8ae28adbe4",
+    "original_fp32_sha256": "22441f8fdc2cb4a6a9b6b62dcdd88721c591ae4cd5c45d669b40e2b78177cfe4"
+  }
+]
